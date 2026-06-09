@@ -1,0 +1,16 @@
+<h1>LISTAR MEDICOS</h1>
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let m of medicos">
+            <td>{{m.id}}</td>
+            <td>{{m.nombre}}</td>
+        </tr>
+       
+    </tbody>
+</table>
